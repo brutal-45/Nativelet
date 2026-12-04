@@ -3,6 +3,21 @@ import { join } from "node:path";
 import NativeletSite from "./components/nativelet-site";
 
 const components = {
+  jenga: { dir: "packages/ui/src/components/jenga-tower", files: ["JengaTower.tsx", "jengaMath.ts", "jengaDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  cube: { dir: "packages/ui/src/components/rubiks-cube", files: ["RubiksCube.tsx", "cubeMath.ts", "cubeDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  tear: { dir: "packages/ui/src/components/tear-ticket", files: ["TearTicket.tsx", "tearMath.ts", "tearDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  roulette: { dir: "packages/ui/src/components/roulette-wheel", files: ["RouletteWheel.tsx", "rouletteMath.ts", "rouletteDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  origami: { dir: "packages/ui/src/components/origami-fold", files: ["OrigamiFold.tsx", "foldMath.ts", "foldController.ts", "foldDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  dice: { dir: "packages/ui/src/components/dice-tray", files: ["DiceTray.tsx", "diceMath.ts", "diceDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  burn: { dir: "packages/ui/src/components/burn-dismiss", files: ["BurnDismiss.tsx", "burnMath.ts", "burnDesign.ts", "Example.tsx", "README.md", "LICENSE"] },
+  patchbay: {dir: "packages/ui/src/components/patchbay", files: ["CablePatchbay.tsx", "cableMath.ts", "Example.tsx", "README.md", "LICENSE"]},
+  lavalamp: { dir: "packages/ui/src/components/lava-lamp", files: ["LavaLamp.tsx", "lavaMath.ts", "Example.tsx", "README.md", "LICENSE"] },
+  jelly: { dir: "packages/ui/src/components/jelly-poke", files: ["JellyPoke.tsx", "jellyMath.ts", "Example.tsx", "README.md", "LICENSE"] },
+  upload: { dir: "packages/ui/src/components/upload-morph", files: ["UploadMorph.tsx", "uploadMath.ts", "Example.tsx", "README.md", "LICENSE"] },
+  schrodinger: { dir: "packages/ui/src/components/schrodinger-tank", files: ["SchrodingerTank.tsx", "schrodingerMath.ts", "Example.tsx", "README.md", "LICENSE"] },
+  soapbubble: { dir: "packages/ui/src/components/soap-bubble", files: ["SoapBubble.tsx", "bubbleMath.ts", "Example.tsx", "README.md", "LICENSE"] },
+  liquidrefresh: { dir: "packages/ui/src/components/liquid-refresh", files: ["LiquidRefresh.tsx", "refreshMath.ts", "Example.tsx", "README.md", "LICENSE"] },
+  slingshot: { dir: "packages/ui/src/components/slingshot", files: ["Slingshot.tsx", "slingMath.ts", "Example.tsx", "README.md", "LICENSE"] },
   pottery: { dir: "packages/ui/src/components/pottery-wheel", files: ["PotteryWheel.tsx", "potteryMath.ts", "Example.tsx", "README.md", "LICENSE"] },
   zipper: { dir: "packages/ui/src/components/zipper-reveal", files: ["ZipperReveal.tsx", "zipperMath.ts", "Example.tsx", "README.md", "LICENSE"] },
   gyro: { dir: "packages/ui/src/components/gyroscope", files: ["Gyroscope.tsx", "gyroMath.ts", "gyroControl.ts", "gyroShader.ts", "Example.tsx", "README.md", "LICENSE"] },
@@ -71,6 +86,21 @@ function read(dir: string, files: readonly string[]) {
 
 export default function Home() {
   const sources = {
+    jenga: read(components.jenga.dir, components.jenga.files),
+    cube: read(components.cube.dir, components.cube.files),
+    tear: read(components.tear.dir, components.tear.files),
+    roulette: read(components.roulette.dir, components.roulette.files),
+    origami: read(components.origami.dir, components.origami.files),
+    dice: read(components.dice.dir, components.dice.files),
+    burn: read(components.burn.dir, components.burn.files),
+    patchbay: read(components.patchbay.dir, components.patchbay.files),
+    lavalamp: read(components.lavalamp.dir, components.lavalamp.files),
+    jelly: read(components.jelly.dir, components.jelly.files),
+    upload: read(components.upload.dir, components.upload.files),
+    schrodinger: read(components.schrodinger.dir, components.schrodinger.files),
+    soapbubble: read(components.soapbubble.dir, components.soapbubble.files),
+    liquidrefresh: read(components.liquidrefresh.dir, components.liquidrefresh.files),
+    slingshot: read(components.slingshot.dir, components.slingshot.files),
     pottery: read(components.pottery.dir, components.pottery.files),
     zipper: read(components.zipper.dir, components.zipper.files),
     cradle: read(components.cradle.dir, components.cradle.files),

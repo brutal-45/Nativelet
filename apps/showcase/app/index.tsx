@@ -21,6 +21,20 @@ export default function ShowcaseHome() {
   const holdPage = (hold: boolean) => { if (orientation === 'vertical') (pageRef.current as any)?.setNativeProps?.({ scrollEnabled: !hold }); };
   return <SafeAreaView style={styles.page}><ScrollView ref={pageRef} contentContainerStyle={styles.content}>
     <View style={styles.header}><Text style={styles.brand}>nativelet</Text><Text style={styles.badge}>NATIVE STUDY / 01</Text></View>
+    <Link href="/upload-morph" style={styles.note}>New: Upload Morph →</Link>
+    <Link href="/schrodinger-tank" style={styles.note}>New: Schrodinger Tank →</Link>
+    <Link href="/jelly-poke" style={styles.note}>New: Jelly Poke →</Link>
+    <Link href="/lava-lamp" style={styles.note}>New: Lava Lamp →</Link>
+    <Link href="/soap-bubble" style={styles.note}>New: Soap Bubble →</Link>
+    <Link href="/liquid-refresh" style={styles.note}>New: Liquid Pull-to-Refresh →</Link>
+    <Link href="/jenga-tower" style={styles.note}>New: Jenga Tower →</Link>
+    <Link href="/tear-ticket" style={styles.note}>New: Tear-off Ticket →</Link>
+    <Link href="/roulette-wheel" style={styles.note}>New: Roulette Wheel →</Link>
+    <Link href="/origami-fold" style={styles.note}>New: Origami Fold →</Link>
+    <Link href="/dice-tray" style={styles.note}>New: 3D Dice Tray →</Link>
+    <Link href="/burn-dismiss" style={styles.note}>New: Burn Dismiss →</Link>
+    <Link href="/patchbay" style={styles.note}>New: Cable Patchbay →</Link>
+    <Link href="/slingshot" style={styles.note}>New: Slingshot →</Link>
     <Link href="/pottery-wheel" style={styles.note}>New: Pottery Wheel →</Link>
     <Link href="/zipper-reveal" style={styles.note}>New: Zipper Reveal →</Link>
     <Link href="/glass" style={styles.note}>New: Liquid Tabs →</Link>

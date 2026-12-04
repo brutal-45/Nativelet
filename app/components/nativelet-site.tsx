@@ -53,6 +53,21 @@ import { GlassShatterPreview } from "./glass-shatter";
 import { VoiceRecorderPreview } from "./voice-recorder";
 import { CymaticsPreview } from "./cymatics";
 import { NewtonsCradlePreview } from "./newtons-cradle";
+import { BurnDismissPreview } from "./burn-dismiss";
+import { DiceTrayPreview } from "./dice-tray";
+import { OrigamiFoldPreview } from "./origami-fold";
+import { RouletteWheelPreview } from "./roulette-wheel";
+import { TearTicketPreview } from "./tear-ticket";
+import { RubiksCubePreview } from "./rubiks-cube";
+import { JengaTowerPreview } from "./jenga-tower";
+import { CablePatchbayPreview } from "./patchbay";
+import { SlingshotPreview } from "./slingshot";
+import { LiquidRefreshPreview } from "./liquid-refresh";
+import { SoapBubblePreview } from "./soap-bubble";
+import { LavaLampPreview } from "./lava-lamp";
+import { JellyPokePreview } from "./jelly-poke";
+import { UploadMorphPreview } from "./upload-morph";
+import { SchrodingerTankPreview } from "./schrodinger-tank";
 import { PotteryWheelPreview } from "./pottery-wheel";
 import { ZipperRevealPreview } from "./zipper-reveal";
 import { GyroscopePreview } from "./gyroscope";
@@ -589,6 +604,66 @@ export default function NativeletSite({
                 <div className={gallery.study} aria-hidden="true"><div className={gallery.miniCradle}><i /><i /><i /><i /><i /></div></div>
                 <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 47</span><strong>Newton&apos;s Cradle</strong><small>Pull back and release · momentum clicks through, same count swings out</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
               </button>
+              <button className={gallery.tile} hidden={!matches("Jenga Tower", "Pull blocks from a 3D tower with real physics · it wobbles, drags along and topples")} onClick={(event) => openComponent(event, "jenga")} aria-haspopup="dialog" aria-label="Open Jenga Tower web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/jenga-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 61</span><strong>Jenga Tower</strong><small>Pull blocks from a 3D tower with real physics · it wobbles, drags along and topples</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Rubik's Cube", "Turn any layer of a 3D cube like a real one · it coasts, clicks into place and scrambles, undoes and solves")} onClick={(event) => openComponent(event, "cube")} aria-haspopup="dialog" aria-label="Open Rubik's Cube web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/cube-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 60</span><strong>Rubik&apos;s Cube</strong><small>Turn any layer of a 3D cube like a real one · it coasts, clicks into place and scrambles, undoes and solves</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Tear-off Ticket", "Pull the stub of a perforated ticket · the paper tears bridge by bridge and the stub falls free")} onClick={(event) => openComponent(event, "tear")} aria-haspopup="dialog" aria-label="Open Tear-off Ticket web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/tear-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 59</span><strong>Tear-off Ticket</strong><small>Pull the stub of a perforated ticket · the paper tears bridge by bridge and the stub falls free</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Roulette Wheel", "Spin a 3D roulette wheel · the ball circles, drops, bounces and settles")} onClick={(event) => openComponent(event, "roulette")} aria-haspopup="dialog" aria-label="Open Roulette Wheel web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/roulette-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 58</span><strong>Roulette Wheel</strong><small>Spin a 3D roulette wheel · the ball circles, drops, bounces and settles</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Origami Fold", "Fold a sheet of paper any way you like · press and drag in any direction")} onClick={(event) => openComponent(event, "origami")} aria-haspopup="dialog" aria-label="Open Origami Fold web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/origami-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 57</span><strong>Origami Fold</strong><small>Fold a sheet of paper any way you like · press and drag in any direction</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("3D Dice Tray", "Pick up, flick and throw real 3D dice · they tumble, bounce and settle")} onClick={(event) => openComponent(event, "dice")} aria-haspopup="dialog" aria-label="Open 3D Dice Tray web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/dice-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 55</span><strong>3D Dice Tray</strong><small>Pick up, flick and throw real 3D dice · they tumble, bounce and settle</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Burn Dismiss", "Touch to ignite · hold to feed the fire, restore to rewind it")} onClick={(event) => openComponent(event, "burn")} aria-haspopup="dialog" aria-label="Open Burn Dismiss web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/burn-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 54</span><strong>Burn Dismiss</strong><small>Touch to ignite · hold to feed the fire, restore to rewind it</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Cable Patchbay", "Unplug, swing and reconnect a weighted cable")} onClick={(event) => openComponent(event, "patchbay")} aria-haspopup="dialog" aria-label="Open Cable Patchbay web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/patchbay-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 53</span><strong>Cable Patchbay</strong><small>Unplug, swing and reconnect a weighted cable</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Slingshot", "Pull the pouch back, aim by the dots · release to launch")} onClick={(event) => openComponent(event, "slingshot")} aria-haspopup="dialog" aria-label="Open Slingshot web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/slingshot-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 52</span><strong>Slingshot</strong><small>Pull the pouch back, aim by the dots · release to launch</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Liquid Pull-to-Refresh", "Pull the list down · a drop of water stretches, snaps and refreshes")} onClick={(event) => openComponent(event, "liquidrefresh")} aria-haspopup="dialog" aria-label="Open Liquid Pull-to-Refresh web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/liquid-refresh-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 62</span><strong>Liquid Pull-to-Refresh</strong><small>Pull the list down · a drop of water stretches, snaps and refreshes</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Upload Morph", "Drop, upload, done · one pill morphs through the whole flow")} onClick={(event) => openComponent(event, "upload")} aria-haspopup="dialog" aria-label="Open Upload Morph web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/upload-morph-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 67</span><strong>Upload Morph</strong><small>Drop, upload, done · one pill morphs through the whole flow</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Schrodinger Tank", "Fire a quantum wavepacket at slits and walls · interference and tunnelling")} onClick={(event) => openComponent(event, "schrodinger")} aria-haspopup="dialog" aria-label="Open Schrodinger Tank web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/schrodinger-tank-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 66</span><strong>Schrodinger Tank</strong><small>Fire a quantum wavepacket at slits and walls · interference and tunnelling</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Jelly Poke", "Poke it, pull it, watch it wobble · soft-body springs")} onClick={(event) => openComponent(event, "jelly")} aria-haspopup="dialog" aria-label="Open Jelly Poke web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/jelly-poke-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 65</span><strong>Jelly Poke</strong><small>Poke it, pull it, watch it wobble · soft-body springs</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Lava Lamp", "Wax rises, cools and sinks · blobs merge and pinch apart")} onClick={(event) => openComponent(event, "lavalamp")} aria-haspopup="dialog" aria-label="Open Lava Lamp web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/lava-lamp-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 64</span><strong>Lava Lamp</strong><small>Wax rises, cools and sinks · blobs merge and pinch apart</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
+              <button className={gallery.tile} hidden={!matches("Soap Bubble", "Blow it, steer it, poke it · thin-film swirls and merging")} onClick={(event) => openComponent(event, "soapbubble")} aria-haspopup="dialog" aria-label="Open Soap Bubble web preview">
+                <div className={gallery.study} aria-hidden="true"><img src="/soap-bubble-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
+                <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 63</span><strong>Soap Bubble</strong><small>Blow it, steer it, poke it · thin-film swirls and merging</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
+              </button>
               <button className={gallery.tile} hidden={!matches("Pottery Wheel", "Drag across spinning clay · press it in, pull it out, shape a vase")} onClick={(event) => openComponent(event, "pottery")} aria-haspopup="dialog" aria-label="Open Pottery Wheel web preview">
                 <div className={gallery.study} aria-hidden="true"><img src="/pottery-cover.svg" alt="" style={{height:"150px",width:"auto",maxWidth:"94%",objectFit:"contain"}} /></div>
                 <div className={gallery.caption}><div><span className={gallery.label}>WEB PREVIEW · 51</span><strong>Pottery Wheel</strong><small>Drag across spinning clay · press it in, pull it out, shape a vase</small></div><ArrowUpRight size={20} aria-hidden="true" /></div>
@@ -736,7 +811,7 @@ export default function NativeletSite({
               </div>
               {panel === "preview" ? (
                 <>
-                {which === "pottery" ? (dialogOpen ? <PotteryWheelPreview /> : null) : which === "zipper" ? (dialogOpen ? <ZipperRevealPreview /> : null) : which === "gyro" ? <GyroscopePreview /> : which === "galton" ? <GaltonBoardPreview /> : which === "cradle" ? <NewtonsCradlePreview /> : which === "pins" ? <PinArtBoardPreview /> : which === "plasma" ? <PlasmaGlobePreview /> : which === "cymatics" ? <CymaticsPreview /> : which === "venom" ? <VenomButtonPreview /> : which === "recorder" ? <VoiceRecorderPreview /> : which === "shatter" ? <GlassShatterPreview /> : which === "crumple" ? <PaperCrumplePreview /> : which === "flow" ? <FlowFieldPreview /> : which === "player" ? <MiniPlayerPreview /> : which === "path" ? <MotionPathPreview /> : which === "timeline" ? <TimelineTrimPreview /> : which === "wheel" ? <WheelTimePickerPreview /> : which === "range" ? <RangeStackPreview /> : which === "strings" ? <PluckedStringsPreview /> : which === "hourglass" ? <SandHourglassPreview /> : which === "prism" ? <PrismPreview /> : which === "reveal" ? <CodeRevealPreview /> : which === "coin" ? <CoinPreview /> : which === "blackhole" ? <BlackHoleLensPreview /> : which === "pendulum" ? <ChaosPendulumPreview /> : which === "fog" ? <FoggedGlassPreview /> : which === "banner" ? <ClothBannerPreview /> : which === "flap" ? <SplitFlapBoardPreview /> : which === "mosaic" ? <MosaicGalleryPreview /> : which === "bubbles" ? <BubblePickerPreview /> : which === "transitions" ? <GLTransitionsPreview /> : which === "fold" ? <FoldedPassPreview /> : which === "genie" ? <GenieDismissPreview /> : which === "morph" ? <TextMorphPreview /> : which === "light" ? <LightPaintingPreview /> : which === "blossom" ? <BlossomQRPreview /> : which === "orbit" ? <OrbitQRPreview /> : which === "curl" ? <PageCurlPreview /> : which === "pinch" ? <PinchGalleryPreview /> : which === "chart" ? <ScrubChartPreview /> : which === "lens" ? <GlassLensPreview /> : which === "ripple" ? <RippleRevealPreview /> : which === "gooey" ? <GooeyMenuPreview /> : which === "carousel" ? <StackedCarouselPreview /> : which === "sort" ? <DragToSortPreview /> : which === "expand" ? <ExpandingCardPreview /> : which === "swipe" ? <SwipeRowPreview /> : which === "glass" ? <LiquidTabsPreview /> : which === "toast" ? <ToastStackPreview /> : which === "capsule" ? (
+                {which === "upload" ? (dialogOpen ? <UploadMorphPreview /> : null) : which === "schrodinger" ? (dialogOpen ? <SchrodingerTankPreview /> : null) : which === "jelly" ? (dialogOpen ? <JellyPokePreview /> : null) : which === "lavalamp" ? (dialogOpen ? <LavaLampPreview /> : null) : which === "soapbubble" ? (dialogOpen ? <SoapBubblePreview /> : null) : which === "liquidrefresh" ? (dialogOpen ? <LiquidRefreshPreview /> : null) : which === "jenga" ? (dialogOpen ? <JengaTowerPreview /> : null) : which === "cube" ? (dialogOpen ? <RubiksCubePreview /> : null) : which === "tear" ? (dialogOpen ? <TearTicketPreview /> : null) : which === "roulette" ? (dialogOpen ? <RouletteWheelPreview /> : null) : which === "origami" ? (dialogOpen ? <OrigamiFoldPreview /> : null) : which === "dice" ? (dialogOpen ? <DiceTrayPreview /> : null) : which === "burn" ? (dialogOpen ? <BurnDismissPreview /> : null) : which === "patchbay" ? (dialogOpen ? <CablePatchbayPreview /> : null) : which === "slingshot" ? (dialogOpen ? <SlingshotPreview /> : null) : which === "pottery" ? (dialogOpen ? <PotteryWheelPreview /> : null) : which === "zipper" ? (dialogOpen ? <ZipperRevealPreview /> : null) : which === "gyro" ? <GyroscopePreview /> : which === "galton" ? <GaltonBoardPreview /> : which === "cradle" ? <NewtonsCradlePreview /> : which === "pins" ? <PinArtBoardPreview /> : which === "plasma" ? <PlasmaGlobePreview /> : which === "cymatics" ? <CymaticsPreview /> : which === "venom" ? <VenomButtonPreview /> : which === "recorder" ? <VoiceRecorderPreview /> : which === "shatter" ? <GlassShatterPreview /> : which === "crumple" ? <PaperCrumplePreview /> : which === "flow" ? <FlowFieldPreview /> : which === "player" ? <MiniPlayerPreview /> : which === "path" ? <MotionPathPreview /> : which === "timeline" ? <TimelineTrimPreview /> : which === "wheel" ? <WheelTimePickerPreview /> : which === "range" ? <RangeStackPreview /> : which === "strings" ? <PluckedStringsPreview /> : which === "hourglass" ? <SandHourglassPreview /> : which === "prism" ? <PrismPreview /> : which === "reveal" ? <CodeRevealPreview /> : which === "coin" ? <CoinPreview /> : which === "blackhole" ? <BlackHoleLensPreview /> : which === "pendulum" ? <ChaosPendulumPreview /> : which === "fog" ? <FoggedGlassPreview /> : which === "banner" ? <ClothBannerPreview /> : which === "flap" ? <SplitFlapBoardPreview /> : which === "mosaic" ? <MosaicGalleryPreview /> : which === "bubbles" ? <BubblePickerPreview /> : which === "transitions" ? <GLTransitionsPreview /> : which === "fold" ? <FoldedPassPreview /> : which === "genie" ? <GenieDismissPreview /> : which === "morph" ? <TextMorphPreview /> : which === "light" ? <LightPaintingPreview /> : which === "blossom" ? <BlossomQRPreview /> : which === "orbit" ? <OrbitQRPreview /> : which === "curl" ? <PageCurlPreview /> : which === "pinch" ? <PinchGalleryPreview /> : which === "chart" ? <ScrubChartPreview /> : which === "lens" ? <GlassLensPreview /> : which === "ripple" ? <RippleRevealPreview /> : which === "gooey" ? <GooeyMenuPreview /> : which === "carousel" ? <StackedCarouselPreview /> : which === "sort" ? <DragToSortPreview /> : which === "expand" ? <ExpandingCardPreview /> : which === "swipe" ? <SwipeRowPreview /> : which === "glass" ? <LiquidTabsPreview /> : which === "toast" ? <ToastStackPreview /> : which === "capsule" ? (
                   <>
                     <div className={gallery.orientation} role="group" aria-label="Capsule state">
                       {CAPSULE_STATES.map((name) => (
@@ -944,6 +1019,16 @@ export default function NativeletSite({
               <a href="/privacy">Privacy Policy</a>
             </motion.nav>
           </div>
+          <nav className={styles.footerComponents} aria-label="All components">
+            <h3>All components</h3>
+            <ul>
+              {(Object.keys(META) as ComponentId[]).map((id) => (
+                <li key={id}>
+                  <a href={`/components/${id}`}>{META[id].title}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <div className={styles.footerWord} aria-hidden="true">
             {"nativelet".split("").map((letter, index) => (
               <span key={index} className={styles.footerMask}>
