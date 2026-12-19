@@ -20,7 +20,14 @@ const COVERS: Partial<Record<ComponentId, string>> = {
   liquidrefresh: "/liquid-refresh-cover.svg",
   soapbubble: "/soap-bubble-cover.svg",
   lavalamp: "/lava-lamp-cover.svg",
-  jelly: "/jelly-poke-cover.svg",
+  storm: "/storm-rod-cover.svg",
+  forcechains: "/force-chains-cover.png",
+  mach: "/mach-cone-cover.png",
+  bookshelf: "/bookshelf-cover.png",
+  cardwallet: "/card-wallet-cover.png",
+  tapemeasure: "/tape-measure-cover.png",
+  mirror: "/anamorphic-mirror-cover.png",
+  tensegrity: "/tensegrity-table-cover.png",
   upload: "/upload-morph-cover.svg",
   schrodinger: "/schrodinger-tank-cover.svg",
   pottery: "/pottery-cover.svg",
@@ -105,12 +112,10 @@ export default function ComponentPage({ params }: { params: { id: string } }) {
         <span>{meta.title}</span>
       </nav>
       <article className={styles.article}>
-        <p className={styles.kicker}>React Native · Skia · Gesture Handler · Component {meta.number}</p>
         <h1 className={styles.title}>{meta.title}</h1>
         {cover ? (
           <img className={styles.cover} src={cover} alt={`${meta.title} component preview`} />
         ) : null}
-        <p className={styles.note}>{meta.note}</p>
         <div className={styles.actions}>
           <a href={`${REPO}/tree/main/packages/ui/src/components/${meta.folder}`}>
             Copy the source on GitHub

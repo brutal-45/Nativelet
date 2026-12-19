@@ -21,9 +21,9 @@ export default function ShowcaseHome() {
   const holdPage = (hold: boolean) => { if (orientation === 'vertical') (pageRef.current as any)?.setNativeProps?.({ scrollEnabled: !hold }); };
   return <SafeAreaView style={styles.page}><ScrollView ref={pageRef} contentContainerStyle={styles.content}>
     <View style={styles.header}><Text style={styles.brand}>nativelet</Text><Text style={styles.badge}>NATIVE STUDY / 01</Text></View>
+    <Link href="/force-chains" style={styles.note}>New: Force Chains →</Link>
     <Link href="/upload-morph" style={styles.note}>New: Upload Morph →</Link>
     <Link href="/schrodinger-tank" style={styles.note}>New: Schrodinger Tank →</Link>
-    <Link href="/jelly-poke" style={styles.note}>New: Jelly Poke →</Link>
     <Link href="/lava-lamp" style={styles.note}>New: Lava Lamp →</Link>
     <Link href="/soap-bubble" style={styles.note}>New: Soap Bubble →</Link>
     <Link href="/liquid-refresh" style={styles.note}>New: Liquid Pull-to-Refresh →</Link>
@@ -38,6 +38,10 @@ export default function ShowcaseHome() {
     <Link href="/pottery-wheel" style={styles.note}>New: Pottery Wheel →</Link>
     <Link href="/zipper-reveal" style={styles.note}>New: Zipper Reveal →</Link>
     <Link href="/glass" style={styles.note}>New: Liquid Tabs →</Link>
+    <Link href="/wooden-drawer" style={styles.note}>New: Wooden Drawer →</Link>
+    <Link href="/seismograph" style={styles.note}>Seismograph →</Link>
+    <Link href="/stirling-engine" style={styles.note}>New: Stirling Engine →</Link>
+    <Link href="/tape-measure" style={styles.note}>New: Tape Measure →</Link>
     <Link href="/capsule" style={styles.note}>Next: Morph Capsule →</Link>
     <Text accessibilityRole="header" style={styles.title}>{'A small rail.\nA world of previews.'}</Text>
     <Text style={styles.subtitle}>Press a tick. Drag to explore. Release to choose.</Text>
